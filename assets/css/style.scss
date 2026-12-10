@@ -83,3 +83,33 @@ strong, b {
   display: block;
 }
 
+
+
+/* --- GitHub links in blog posts --- */
+.gh-btn-row { text-align: center; margin: 10px 0 24px; }
+.gh-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 20px; border-radius: 999px;
+  background: #24292f; color: #fff !important;
+  font-weight: 500; text-decoration: none !important;
+  transition: opacity .15s;
+}
+.gh-btn:hover { opacity: .85; }
+.gh-btn i { font-size: 1.15em; }
+
+.gh-card {
+  display: flex !important; align-items: center; gap: 16px;
+  max-width: 460px; margin: 28px auto; padding: 16px 22px;
+  border: 1px solid rgba(127,127,127,.35); border-radius: 12px;
+  color: inherit !important; text-decoration: none !important;
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.gh-card:hover {
+  border-color: rgba(127,127,127,.7);
+  box-shadow: 0 4px 14px rgba(0,0,0,.08);
+  transform: translateY(-1px);
+}
+.gh-card > i { font-size: 2.2rem; }
+.gh-card-title { display: block; font-weight: 600; font-family: monospace; }
+.gh-card-sub { display: block; font-size: .9em; opacity: .7; }
+[data-theme="dark"] .gh-btn { background: #f0f3f6; color: #24292f !important; }
